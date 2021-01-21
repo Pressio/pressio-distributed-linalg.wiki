@@ -59,15 +59,18 @@ TRILINOS_PFX=<where-you-want-to-install-trilinos>
 
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE="Release" \
-	-DBUILD_SHARED_LIBS=ON \
-	-DCMAKE_VERBOSE_MAKEFILE=ON \
-	-DTPL_ENABLE_MPI=ON \
-	-DMPI_BASE_DIR=${MPI_BASE_DIR} \
-	-DTrilinos_ENABLE_Tpetra=ON \
-	-DTrilinos_ENABLE_TpetraTSQR=ON \
-	-DTrilinos_ENABLE_Epetra=ON \
-	-DCMAKE_INSTALL_PREFIX=${TRILINOS_PFX} \
-	${TRILINOS_SRC}
+    -DBUILD_SHARED_LIBS=ON \
+    -DCMAKE_VERBOSE_MAKEFILE=ON \
+    -DTPL_ENABLE_MPI=ON \
+    -DMPI_BASE_DIR=${MPI_BASE_DIR} \
+    -DTrilinos_ENABLE_Tpetra=ON \
+    -DTrilinos_ENABLE_TpetraTSQR=ON \
+    -DTrilinos_ENABLE_Epetra=ON \
+    -DTrilinos_ENABLE_Ifpack:BOOL=ON \
+    -DTrilinos_ENABLE_Ifpack2:BOOL=ON \
+    -DTrilinos_ENABLE_Triutils=ON \
+    -DCMAKE_INSTALL_PREFIX=${TRILINOS_PFX} \
+    ${TRILINOS_SRC}
 
 make -j4 install
 ```
