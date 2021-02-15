@@ -88,8 +88,9 @@ If you don't want to build Trilinos yourself, but want `pressio-tools` build it 
 ```bash
 # ensure TRILINOS_ROOT is not defined
 unset TRILINOS_ROOT
-
+# set MPI base 
 export MPI_BASE_DIR=<full-path-to-your-MPI-installation>
+
 # if you have ssh keys ready for github (--recursive is needed for git submodules)
 git clone --recursive git@github.com:Pressio/pressio-tools.git
 # for http: git clone --recursive https://github.com/Pressio/pressio-tools.git
