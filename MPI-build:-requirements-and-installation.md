@@ -53,9 +53,9 @@ To help you out, here is a sample configure script only enabling the minimun set
 ```bash
 #!/bin/bash
 
-TRILINOS_SRC=<point-to-your-trilinos-source>
-MPI_BASE_DIR=<full-path-to-your-MPI-installation>
-TRILINOS_PFX=<where-you-want-to-install-trilinos>
+export MPI_BASE_DIR=<full-path-to-your-MPI-installation>
+export TRILINOS_SRC=<point-to-your-trilinos-source>
+export TRILINOS_PFX=<where-you-want-to-install-trilinos>
 
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE="Release" \
