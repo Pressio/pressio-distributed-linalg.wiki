@@ -1,7 +1,7 @@
 
 # Requirements
 
-- CMake 3.13.0 or newer
+- CMake 3.18.0 or newer
 
 - A C,C++ (supporting C++14) and Fortran compilers: for example GNU compilers.
 
