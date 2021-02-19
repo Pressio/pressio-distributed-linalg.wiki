@@ -1,16 +1,16 @@
 
 # Requirements
 
-- CMake 3.13.0 or newer
+- CMake>=3.18.0 
 
-- A C,C++ (supporting C++14) and Fortran compilers: for example GNU compilers.
+- A C,C++ (supporting C++11) and Fortran compilers: for example GNU compilers.
 
 - BLAS/LAPACK:
   - default libs typically already exist on your machine
   - if you need to install them yourself, you can use a package manager
   - for example, OpenBLAS contains both BLAS and LAPACK: https://www.openblas.net/
 
-- Python3, pip, numpy, scipy
+- Python3, pip, numpy, scipy, pyyaml, mpi4py
 
 - MPI:
   - to install from scratch, see e.g. this: https://www.open-mpi.org/software/ompi/v4.1/.
