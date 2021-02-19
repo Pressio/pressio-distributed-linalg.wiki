@@ -39,7 +39,8 @@ export MPI_BASE_DIR=<full-path-to-your-MPI-installation>
 git clone --recursive git@github.com:Pressio/pressio-tools.git
 # for http: git clone --recursive https://github.com/Pressio/pressio-tools.git
 
-pip install ./pressio-tools --trilinos-basedir=<full-path-to-your-trilinos-installation>
+cd pressio-tools
+python3 setup.py install --trilinos-basedir=<full-path-to-your-trilinos-installation>
 ```
 
 ## (b) You DO NOT have Trilinos and want to build it on your own
