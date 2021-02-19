@@ -76,7 +76,7 @@ Note that building Trilinos, even with just the few packages above, might take a
 The specification of `-DTrilinos_ENABLE_TpetraTSQR=ON`, since the TSQR is critical for pressio-tools.
 Trilinos will use the `MPI_BASE_DIR` you set above to find MPI, and will try to find BLAS and LAPACK automatically via CMake. In this case, to ensure Trilinos finds a *specific* BLAS/LAPACK, you need to set appropriate env vars as detailed for [BLAS](https://cmake.org/cmake/help/latest/module/FindBLAS.html) and [LAPACK](https://cmake.org/cmake/help/latest/module/FindLAPACK.html), or look at the Trilinos documentation directly.
 
-If you build Trilinos this way, you can then set `TRILINOS_ROOT` to point the installation you just completed, and then proceed as in case (a).
+If you build Trilinos this way, then proceed as in case (a).
 
 
 ## (c) You DO NOT have Trilinos but want pressio-tools to build it
