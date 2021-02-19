@@ -36,13 +36,12 @@ We envision the following scenarios conditioned on having Trilinos available.
 Make sure that your Trilinos was built with `-DTrilinos_ENABLE_TpetraTSQR=ON`. This is needed for pressio-tools.
 ```bash
 export MPI_BASE_DIR=<full-path-to-your-MPI-installation>
-export TRILINOS_ROOT=<full-path-to-your-trilinos-installation>
 
 # if you have ssh keys ready for github (--recursive is needed for git submodules)
 git clone --recursive git@github.com:Pressio/pressio-tools.git
 # for http: git clone --recursive https://github.com/Pressio/pressio-tools.git
 
-pip install ./pressio-tools
+pip install ./pressio-tools --trilinos-basedir=<full-path-to-your-trilinos-installation>
 ```
 
 ## (b) You DO NOT have Trilinos and want to build it on your own
