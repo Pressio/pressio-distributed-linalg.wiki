@@ -15,8 +15,10 @@
 
 # Installing pressio-tools
 
-You can proceed as follows:
+Proceed as follows:
 ```bash
+export CXX=<full-path-to-your-C++-compiler>
+
 # if you have ssh keys ready for github (--recursive is needed for git submodules)
 git clone --recursive git@github.com:Pressio/pressio-tools.git
 # for http: git clone --recursive https://github.com/Pressio/pressio-tools.git
