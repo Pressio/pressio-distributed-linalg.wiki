@@ -83,8 +83,6 @@ If you build Trilinos this way, then proceed as in case (a).
 
 If you don't want to build Trilinos yourself, but want `pressio-tools` build it for you, you can proceed as follows:
 ```bash
-# ensure TRILINOS_ROOT is not defined
-unset TRILINOS_ROOT
 # set MPI base 
 export MPI_BASE_DIR=<full-path-to-your-MPI-installation>
 
@@ -93,7 +91,6 @@ git clone --recursive git@github.com:Pressio/pressio-tools.git
 # for http: git clone --recursive https://github.com/Pressio/pressio-tools.git
 
 cd pressio-tools
-python3 setup.py build
 python3 setup.py install
 ```
 In this case, a default, basic build of Trilinos is attempted, and automatically used to build the library `pressio-tools`.
