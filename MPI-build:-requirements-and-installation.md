@@ -27,7 +27,7 @@
 
 # Installing pressio-tools
 
-We envision the following scenarios conditioned on having Trilinos available.
+We envision the following scenarios.
 
 ## (a) You already have Trilinos installed somewhere
 
