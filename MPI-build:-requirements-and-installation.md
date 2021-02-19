@@ -15,7 +15,7 @@
   - or you can use a package manager
 
 - Python3, pip, numpy, scipy, pyyaml, mpi4py
-  - mpi4py: with MPI installed, installing mpi4py is easy: https://mpi4py.readthedocs.io/en/stable/install.html
+  - with MPI installed, installing mpi4py is easy: https://mpi4py.readthedocs.io/en/stable/install.html
 
 - Trilinos:
   - is used as the backend to efficiently compute some large-scale operations, e.g., distributed TSQR
