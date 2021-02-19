@@ -3,7 +3,7 @@
 
 - CMake 3.18.0 or newer
 
-- A C,C++ (supporting C++14) and Fortran compilers: for example GNU compilers.
+- A C++ (supporting C++14) compiler: for example GNU compilers.
 
 - BLAS/LAPACK:
   - default libs typically already exist on your machine
