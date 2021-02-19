@@ -24,12 +24,10 @@ git clone --recursive git@github.com:Pressio/pressio-tools.git
 # for http: git clone --recursive https://github.com/Pressio/pressio-tools.git
 
 cd pressio-tools
-python3 setup.py build
-python3 setup.py install
+python3 setup.py install --single-node=true
 ```
 
 ### Things that can go wrong
 
-- check that the Trilinos found BLAS/LAPACK
-- make sure the compilers used in all steps are consistent
+- make sure the compiler is consistent
 - if you cannot make it work, open an issue or reach out to us
