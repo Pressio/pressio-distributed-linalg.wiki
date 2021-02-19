@@ -96,7 +96,15 @@ python3 setup.py install
 ```
 In this case, a default, basic build of Trilinos is attempted, and automatically used to build the library `pressio-tools`.
 
-### Things that can go wrong
+# Run tests 
+After installing:
+```bash
+cd pressio-tools/tests
+# this assumes you have `mpirun` in your path
+bash runtest_mpi.sh
+```
+
+## Things that can go wrong
 
 - If the Trilinos build does not succeed:
   - the subdirectory `pressio-tools/build/trilinos/build`, contains the CMakeCache and build of Trilinos
