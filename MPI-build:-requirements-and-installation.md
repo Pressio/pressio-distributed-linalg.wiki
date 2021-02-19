@@ -10,14 +10,12 @@
   - if you need to install them yourself, you can use a package manager
   - for example, OpenBLAS contains both BLAS and LAPACK: https://www.openblas.net/
 
-- Python3, pip, numpy, scipy, pyyaml, mpi4py
-
 - MPI:
   - to install from scratch, see e.g. this: https://www.open-mpi.org/software/ompi/v4.1/.
   - or you can use a package manager
 
-- mpi4py:
-  - with MPI installed, installing mpi4py is easy: https://mpi4py.readthedocs.io/en/stable/install.html
+- Python3, pip, numpy, scipy, pyyaml, mpi4py
+  - mpi4py: with MPI installed, installing mpi4py is easy: https://mpi4py.readthedocs.io/en/stable/install.html
 
 - Trilinos:
   - is used as the backend to efficiently compute some large-scale operations, e.g., distributed TSQR
