@@ -13,7 +13,7 @@
 - Python3, pip, numpy, scipy, pyyaml
 
 
-# Install pressio-tools
+# Installation
 ```bash
 export CXX=<full-path-to-your-C++-compiler>
 
