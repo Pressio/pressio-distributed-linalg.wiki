@@ -25,7 +25,7 @@
 
 
 
-# Installing pressio-tools
+# Installation
 
 We envision the following scenarios.
 
